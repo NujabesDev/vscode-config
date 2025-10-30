@@ -1,0 +1,31 @@
+{
+    "workbench.colorTheme": "Catppuccin Macchiato",
+    "window.titleBarStyle": "custom",
+    "workbench.activityBar.location": "hidden",
+    "workbench.startupEditor": "none",
+    "terminal.integrated.commandsToSkipShell": [],
+    "terminal.integrated.enablePersistentSessions": true,
+    "terminal.integrated.fontFamily": "MesloLGS NF",
+    "window.restoreWindows": "preserve",
+    "editor.minimap.enabled": false,
+    "editor.fontSize": 13,
+    "editor.fontFamily": "Fira Code, Menlo, Monaco, 'Courier New', monospace",
+    "editor.fontLigatures": true,
+    "editor.lineHeight": 1.6,
+    "editor.cursorBlinking": "smooth",
+    "editor.cursorSmoothCaretAnimation": "on",
+    "editor.formatOnSave": true,
+    "editor.tabSize": 2,
+    "editor.bracketPairColorization.enabled": true,
+    "editor.guides.bracketPairs": true,
+    "files.autoSave": "onFocusChange",
+    "files.trimTrailingWhitespace": true,
+    "files.insertFinalNewline": true,
+    "workbench.colorCustomizations": {
+        "terminal.background": "#00000000"
+    },
+    "vscode_vibrancy.opacity": 0.65,
+    "terminal.integrated.gpuAcceleration": "off",
+    "window.systemColorTheme": "dark",
+    "window.autoDetectColorScheme": false
+}
